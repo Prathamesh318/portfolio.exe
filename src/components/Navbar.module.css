@@ -1,0 +1,163 @@
+/* Import Poppins font for clean, modern typography */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Navbar container */
+.navbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.95); /* Dark blue with high opacity */
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #3b82f6; /* Blue border */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 50;
+}
+
+/* Container for content */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Nav content layout */
+.navContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+/* Logo styles */
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logoText {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3b82f6; /* Blue logo */
+  transition: color 0.3s ease;
+}
+
+.logoText:hover {
+  color: #1d4ed8; /* Darker blue on hover */
+}
+
+@media (min-width: 640px) {
+  .logoText {
+    font-size: 1.75rem;
+  }
+}
+
+/* Desktop menu */
+.desktopMenu {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .desktopMenu {
+    display: flex;
+  }
+}
+
+/* Desktop nav links */
+.navLink {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #bfdbfe; /* Light blue text */
+  text-transform: uppercase;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+}
+
+.navLink:hover {
+  color: #3b82f6; /* Blue on hover */
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #3b82f6; /* Blue underline */
+  transition: width 0.3s ease;
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+/* Mobile menu button */
+.menuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  background: rgba(59, 130, 246, 0.1); /* Light blue background */
+  border-radius: 8px;
+  color: #3b82f6; /* Blue icon */
+  transition: background 0.3s ease;
+}
+
+.menuButton:hover {
+  background: rgba(59, 130, 246, 0.3);
+}
+
+@media (min-width: 768px) {
+  .menuButton {
+    display: none;
+  }
+}
+
+/* Mobile menu */
+.mobileMenu {
+  position: relative;
+  background: rgba(15, 23, 42, 0.95); /* Dark blue */
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(59, 130, 246, 0.3); /* Light blue border */
+  overflow: hidden;
+  animation: slideIn 0.3s ease-out forwards;
+}
+
+@media (min-width: 768px) {
+  .mobileMenu {
+    display: none;
+  }
+}
+
+@keyframes slideIn {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Mobile nav links */
+.mobileNavLink {
+  display: block;
+  padding: 1rem 1.5rem;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #bfdbfe; /* Light blue text */
+  text-transform: uppercase;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.mobileNavLink:hover {
+  color: #3b82f6; /* Blue on hover */
+}
